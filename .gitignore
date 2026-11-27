@@ -1,8 +1,12 @@
-# Ignore the data folder
-data/
+# Data: only the sample file used by the scheduled workflow is versioned
+data/*
+!data/Orders.csv
+output/
 
-# Ignore Python cache files
+# Airflow runtime logs and IDE settings
+logs/
+.idea/
+
+# Python cache and environment files
 __pycache__/
-
-# Ignore environment files
 .env
